@@ -1,0 +1,143 @@
+.showcase {
+  padding: 6rem 4rem;
+  background: #080b1a;
+  position: relative;
+}
+
+.section-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #1e7ef7;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 1rem;
+  line-height: 1.15;
+}
+
+.text-accent {
+  background: linear-gradient(90deg, #1e7ef7, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.55);
+  margin: 0;
+  max-width: 500px;
+}
+
+.showcase-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.showcase-header .section-subtitle {
+  margin: 0 auto;
+}
+
+.showcase-images {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+.showcase-img {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(30, 126, 247, 0.15);
+  padding: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.showcase-img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 20px 60px rgba(30, 126, 247, 0.25);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.showcase-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(30, 126, 247, 0.15);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.showcase-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(30, 126, 247, 0.08), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.showcase-card:hover {
+  border-color: rgba(30, 126, 247, 0.5);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(30, 126, 247, 0.2);
+}
+
+.showcase-card:hover::before {
+  opacity: 1;
+}
+
+.card-icon {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.6rem;
+}
+
+.card-desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.65;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .showcase {
+    padding: 4rem 1.5rem;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .showcase-grid {
+    grid-template-columns: 1fr;
+  }
+}

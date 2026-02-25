@@ -1,0 +1,146 @@
+.help-student {
+  padding: 6rem 4rem;
+  background: #060814;
+  position: relative;
+  overflow: hidden;
+}
+
+.help-student::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -200px;
+  transform: translateY(-50%);
+  width: 600px;
+  height: 600px;
+  background: rgba(30, 126, 247, 0.07);
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.help-student-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.help-student-header {
+  margin-bottom: 3.5rem;
+}
+
+.help-layout {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.help-grid {
+  flex: 1.2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.help-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(30, 126, 247, 0.12);
+  border-radius: 12px;
+  padding: 1.25rem;
+  transition: all 0.3s;
+}
+
+.help-card:hover {
+  border-color: rgba(30, 126, 247, 0.45);
+  background: rgba(30, 126, 247, 0.06);
+  transform: translateY(-3px);
+}
+
+.help-icon {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.help-text h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.35rem;
+}
+
+.help-text p {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.help-image-side {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 6rem;
+}
+
+.help-img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(30, 126, 247, 0.2);
+}
+
+.help-quote {
+  background: rgba(30, 126, 247, 0.1);
+  border: 1px solid rgba(30, 126, 247, 0.3);
+  border-left: 4px solid #1e7ef7;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+}
+
+.help-quote p {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.8);
+  font-style: italic;
+  margin: 0 0 0.5rem;
+  line-height: 1.6;
+}
+
+.help-quote span {
+  font-size: 0.85rem;
+  color: #4da3ff;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .help-layout {
+    flex-direction: column;
+  }
+  .help-image-side {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .help-img {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .help-student {
+    padding: 4rem 1.5rem;
+  }
+  .help-grid {
+    grid-template-columns: 1fr;
+  }
+  .help-image-side {
+    flex-direction: column;
+  }
+  .help-img {
+    max-width: 100%;
+  }
+}
